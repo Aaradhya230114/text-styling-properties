@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #eeeeee;
+        }
+
+        header {
+            background-color: brown;
+        }
+
+        nav {
+           background-color: aquamarine;
+           font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #intro {
+            background-color: lightpink;
+        }
+
+        .main-section-content h2 {
+            background-color: darkkhaki;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        #bestsellers,
+        footers {
+            background-color: lightyellow;
+        }
+
+        header,
+        nav,
+        #intro,
+        #main-section,
+        #bestsellers,
+        footer {
+            border: 1px solid black;
+        }
+
+        header,
+        nav,
+        #main-section {
+            border-radius: 10px;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        h2,
+        p {
+            color: #333333;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        tr:last-child {
+            color: red;
+        }
+
+        span {
+            color: blue;
+        }
+
+        footer p:first-child span {
+            color: red;
+        }
+
+        .teacher-info {
+            border: 1px solid;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: red;
+            color: white;
+            font-size: 20px;
+            font-weight: bolder;
+
+        }
+        ul{
+            list-style-type: none;
+        }
+        li a{
+            text-decoration: none;
+            color:#333333;
+          font-size:20px ; font-weight: 600;}
+          li a:hover{
+            color: red;
+          }
+          p{
+            font-size: 18px;
+          }
+          h3{
+            font-size: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            text-decoration:underline ;
+          }
+          
+    </style>
+
+</head>
+
+<body>
+    <div class="grid-container">
+        <header style="background-color: cadetblue;">
+            <h1>Black Brick Book Club</h1>
+            <img src="https://bookstrmedia.s3.amazonaws.com/bookstrmedia/wp-content/uploads/2024/02/the-art-of-gifting-how-annotated-books-enhance-the-readers-journey.jpg"
+                alt="books" width="300">
+        </header>
+        <nav>
+            <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Book">home</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Book">online resources</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Book" target='_blank'>reading groups</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Book">contach us</a></li>
+                <li><a href="https://en.wikipedia.org/wiki/Book">post</a></li>
+            </ul>
+        </nav>
+        <div id="intro">
+            <h2>Welcome To Black Brick Book Club </h2>
+            <p>The Black Brick Book Club Is an online community readers in Black Brick Book Club </p>
+        </div>
+        <div id="main-section">
+            <div class="main-section-content">
+                <h2>meet our teachers</h2>
+                <div id="teachers">
+                    <div class="teacher-info">
+                        <div>
+                            <img src="https://media.istockphoto.com/id/1413766112/photo/successful-mature-businessman-looking-at-camera-with-confidence.jpg?s=612x612&w=0&k=20&c=NJSugBzNuZqb7DJ8ZgLfYKb3qPr2EJMvKZ21Sj5Sfq4="
+                                alt="MALE" height="100" width="100">
+                        </div>
+                        <div>
+                            <h3>Tanav</h3>
+                            <p>He teaches us physics and he is a fantastic teacher</p>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="https://img.freepik.com/free-photo/pretty-smiling-joyfully-female-with-fair-hair-dressed-casually-looking-with-satisfaction_176420-15187.jpg"
+                            alt="FEMALE" height="100" width="100">
+                    </div>
+                    <div>
+                        <h3>Adrija</h3>
+                        <p>She teaches us English and she is very kind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="book-reviews" class="main-section-content">
+            <h2>book review</h2>
+            <h3>Alice in wonderland</h3>
+            <p><strong>amit:</strong><q>I love reading this book a must read for everyone</q></p>
+            <h3>what about 3 weeks ?</h3>
+            <p><strong>Johnathan:</strong><q>This book is really awesome .I would definetly give a 5 star </q></p>
+        </div>
+        <div id="videos" class="main-section-content">
+            <h2>related videos </h2>
+            <div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Ulp7U4STuUY?si=b3w6T0VJuvgfP5ed"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <video height="400" width="200" controls autoplay>
+                    <source src="WE.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+        <div class="main-section-content">
+
+            <h2>opening timings</h2>
+            <table>
+                <tr>
+                    <th>monday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>tuesday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>wednesday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>thrusday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>friday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>saturday</th>
+                    <td>11 am-3 pm</td>
+
+                </tr>
+                <tr>
+                    <th>sunday</th>
+                    <td>CLOSED</td>
+
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div id="bestsellers">
+        <h2>Best sellers</h2>
+        <ol>
+            <li><b>The woman in the window</b>by <i>A.J finn</i><br></li>
+            <li><b>half of the Day</b>by <i>Chetan Bhagat</i><br></li>
+            <li><b>stand by me</b>by <i>S.D robertson</i><br></li>
+            <li><b>A good girls Guide to murder</b>by <i>Holly Jackson</i><br></li>
+        </ol>
+    </div>
+    <footer>
+        <P>CONTACT US:Miss Aaradhya</P>
+        <P>PHONE NUMBER:+91 7596918338</P>
+        <ADDRESs>35E,ELGIN ROAD,BHAWANIPUR,KOLKATA-700020</ADDRESs>
+    </footer>
+    <button>Enquiry</button>
+    </div>
+</body>
+
+</html>
